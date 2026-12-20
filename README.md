@@ -34,7 +34,19 @@ I spend more reasoning on decisions that are expensive to reverse. A fast model 
 
 ## Companion tools
 
-The playbook works on its own. [Crossflow](https://github.com/Sherif-Aboulnasr/crossflow) coordinates multiple providers. [Goal Ledger](https://github.com/Sherif-Aboulnasr/goal-ledger) handles competing claims. [Gate First](https://github.com/Sherif-Aboulnasr/gate-first) runs independent checks. [Agents Sync](https://github.com/Sherif-Aboulnasr/agents-sync) keeps one copy of the rules. [Heavy Run](https://github.com/Sherif-Aboulnasr/heavy-run) plans scarce compute.
+These tools are optional. Pick the one that solves the problem in front of you.
+
+| Task | Repository | What it does |
+| --- | --- | --- |
+| Assign a task once | [Goal Ledger](https://github.com/Sherif-Aboulnasr/goal-ledger) | Claim goals across worktrees and honor dependencies. |
+| Agree on done | [Gate First](https://github.com/Sherif-Aboulnasr/gate-first) | Prove a change is needed before a builder starts. |
+| Share instructions | [Agents Sync](https://github.com/Sherif-Aboulnasr/agents-sync) | Keep one rules file for Claude Code and Codex. |
+| Run a second opinion | [Crossflow](https://github.com/Sherif-Aboulnasr/crossflow) | Coordinate Claude Code, Codex and Gemini. |
+| Check capacity | [Heavy Run](https://github.com/Sherif-Aboulnasr/heavy-run) | Plan CPU, GPU and memory use before dispatch. |
+| Watch a chat | [Codex Statusline](https://github.com/Sherif-Aboulnasr/codex-statusline) | See Git changes and agent counts for the current thread. |
+| Point at a UI element | [Beam Picker](https://github.com/Sherif-Aboulnasr/beam-picker) | Copy a local selector and a change request. |
+| Prepare visual assets | [Image Handoffs](https://github.com/Sherif-Aboulnasr/image-handoffs) | Archive original PNGs and export sized copies. |
+| Review leftovers | [Agent Cleanup](https://github.com/Sherif-Aboulnasr/agent-cleanup) | Find build folders and worktrees worth inspecting. |
 
 ## Maintain the kit
 
